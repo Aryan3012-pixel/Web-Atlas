@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ATLAS | The Future of Real Estate Investing</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Geist:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-dim": "#0e1417",
+                      "surface-container-low": "#161d1f",
+                      "on-error": "#690005",
+                      "tertiary-fixed-dim": "#c4c7ca",
+                      "on-secondary-fixed": "#0c193e",
+                      "surface-container-lowest": "#080f11",
+                      "on-primary": "#003641",
+                      "error": "#ffb4ab",
+                      "secondary-fixed": "#dbe1ff",
+                      "inverse-primary": "#00687b",
+                      "on-error-container": "#ffdad6",
+                      "outline-variant": "#3c494d",
+                      "surface-variant": "#2f3638",
+                      "surface-container-highest": "#2f3638",
+                      "on-primary-container": "#005b6c",
+                      "outline": "#859398",
+                      "primary-fixed-dim": "#00d9ff",
+                      "on-surface": "#dde4e6",
+                      "surface-container-high": "#242b2d",
+                      "primary-fixed": "#aeecff",
+                      "surface": "#0e1417",
+                      "surface-tint": "#00d9ff",
+                      "secondary": "#b9c5f3",
+                      "on-secondary-fixed-variant": "#39456c",
+                      "inverse-on-surface": "#2a3234",
+                      "inverse-surface": "#dde4e6",
+                      "tertiary-fixed": "#e0e2e6",
+                      "tertiary-container": "#c5c7cb",
+                      "on-tertiary": "#2d3134",
+                      "on-secondary": "#222f54",
+                      "error-container": "#93000a",
+                      "surface-container": "#1a2123",
+                      "on-secondary-container": "#a8b4e1",
+                      "background": "#0e1417",
+                      "primary-container": "#00d9ff",
+                      "secondary-fixed-dim": "#b9c5f3",
+                      "on-background": "#dde4e6",
+                      "surface-bright": "#333a3d",
+                      "on-primary-fixed-variant": "#004e5d",
+                      "on-surface-variant": "#bbc9ce",
+                      "on-tertiary-fixed-variant": "#44474a",
+                      "on-tertiary-container": "#505356",
+                      "on-tertiary-fixed": "#191c1f",
+                      "primary": "#afecff",
+                      "secondary-container": "#39456c",
+                      "tertiary": "#e1e3e7",
+                      "on-primary-fixed": "#001f26"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "stack-sm": "12px",
+                      "stack-lg": "48px",
+                      "container-max": "1280px",
+                      "margin-mobile": "20px",
+                      "margin-desktop": "64px",
+                      "gutter": "24px",
+                      "stack-md": "24px"
+              },
+              "fontFamily": {
+                      "display-xl": ["Plus Jakarta Sans"],
+                      "headline-lg-mobile": ["Plus Jakarta Sans"],
+                      "label-sm": ["Geist"],
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "headline-lg": ["Plus Jakarta Sans"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "mono-data": ["Geist"],
+                      "headline-md": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "display-xl": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "mono-data": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body { background-color: #0e1417; color: #dde4e6; overflow-x: hidden; }
+        .glass { background: rgba(16, 29, 66, 0.4); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .glass-bright { background: rgba(0, 217, 255, 0.05); backdrop-filter: blur(40px); border: 1px solid rgba(0, 217, 255, 0.2); }
+        .neon-glow { text-shadow: 0 0 10px rgba(0, 217, 255, 0.5), 0 0 20px rgba(0, 217, 255, 0.3); }
+        .neon-border { border: 1px solid rgba(0, 217, 255, 0.3); box-shadow: 0 0 15px rgba(0, 217, 255, 0.1); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+        .animate-float { animation: float 6s ease-in-out infinite; }
+
+        .gradient-text { background: linear-gradient(135deg, #afecff 0%, #00d9ff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0e1417; }
+        ::-webkit-scrollbar-thumb { background: #3c494d; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #00d9ff; }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full z-[100] bg-surface/40 dark:bg-surface/40 backdrop-blur-[20px] border-b border-on-surface/10 shadow-none">
+<div class="flex justify-between items-center px-margin-desktop py-unit max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-4">
+<img alt="ATLAS Logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzRLqZhrfjY1EftMW9aM8PwwUmTtcs3l36mY3wIYDxvJlYgtjVH8JyIxJC5uXjW6ubGzucDdSNSccJ8WYH9_M8AM7vmVap2vR8AeJaWZDNrDG-XvhxVa7ir95IdkO-owaiDzaYRlQtmkV9fhGbT3SRnNm-EizWTBxmTOOlNaKbrJRwlRAm6aRTMf-XR9DciOU_uv0NH80EOJ6JBMjQCB8k0gGnqALwQcG_ntLVnUg7RRRo3p1gnFLMEb8VzOSvuXY-hdCbur-DpFFF"/>
+<span class="font-display-xl text-headline-md tracking-tighter text-primary dark:text-primary-fixed-dim">ATLAS</span>
+</div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-primary transition-all duration-300 py-1" href="#">Explore Investments</a>
+<a class="text-on-surface/80 dark:text-on-surface/80 hover:text-primary transition-all duration-300 py-1" href="#">Watch Demo</a>
+</div>
+<div class="flex items-center gap-gutter">
+<button class="bg-primary-container text-on-primary-fixed px-6 py-2.5 rounded-full font-bold hover:scale-105 active:scale-95 transition-all duration-300">
+                    Join Atlas
+                </button>
+</div>
+</div>
+</nav>
+<!-- HERO SECTION -->
+<section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden pt-20">
+<!-- STITCH_SHADER_START:ANIMATION_4 class="absolute inset-0 w-full h-full opacity-60" -->
+<div class="absolute inset-0 w-full h-full opacity-60" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_4" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_4');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+varying vec2 v_texCoord;
+uniform float u_time;
+uniform vec2 u_resolution;
+
+float grid(vec2 uv, float res) {
+    vec2 grid = fract(uv * res);
+    return 1.0 - smoothstep(0.0, 0.05, min(grid.x, grid.y));
+}
+
+void main() {
+    vec2 uv = (gl_FragCoord.xy - 0.5 * u_resolution.xy) / min(u_resolution.y, u_resolution.x);
+    
+    // Globe distortion
+    float d = length(uv);
+    float z = sqrt(1.0 - d * d);
+    vec2 sphereUv = uv / (z + 1.0);
+    
+    if (d > 0.9) {
+        discard;
+    }
+
+    // Rotation
+    float angle = u_time * 0.1;
+    mat2 rot = mat2(cos(angle), -sin(angle), sin(angle), cos(angle));
+    sphereUv = rot * sphereUv;
+
+    // Grid lines
+    float g1 = grid(sphereUv, 20.0);
+    float g2 = grid(sphereUv, 5.0);
+    
+    // Pulse effect
+    float pulse = sin(u_time * 2.0 + d * 5.0) * 0.5 + 0.5;
+    
+    vec3 cyan = vec3(0.0, 0.85, 1.0);
+    vec3 blue = vec3(0.06, 0.11, 0.26);
+    
+    vec3 color = mix(blue, cyan, g1 * 0.5);
+    color += cyan * g2 * pulse;
+    
+    // Atmosphere glow
+    float glow = smoothstep(0.7, 0.9, d);
+    color += cyan * glow * 0.5;
+
+    gl_FragColor = vec4(color, 1.0 - smoothstep(0.85, 0.9, d));
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_4 -->
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div class="space-y-stack-md">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary font-mono-data text-label-sm uppercase tracking-widest">Digital Property Revolution</span>
+<h1 class="font-display-xl text-display-xl leading-tight">
+                    The Future of <br/>
+<span class="gradient-text">Real Estate Investing</span> <br/>
+                    Starts Here.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                    Own fractional shares of premium land and real estate assets with complete transparency and digital ownership secured by blockchain technology.
+                </p>
+<div class="flex flex-wrap gap-gutter pt-unit">
+<button class="bg-primary text-on-primary-fixed px-8 py-4 rounded-lg font-bold hover:shadow-[0_0_30px_rgba(0,217,255,0.4)] transition-all">
+                        Explore Investment Opportunities
+                    </button>
+<button class="glass border border-white/10 px-8 py-4 rounded-lg font-bold flex items-center gap-2 hover:bg-white/5 transition-all">
+<span class="material-symbols-outlined">play_circle</span>
+                        Watch Demo
+                    </button>
+</div>
+</div>
+<!-- Hero Metrics Glass Card -->
+<div class="lg:justify-self-end w-full max-w-md">
+<div class="glass p-stack-md rounded-xl space-y-stack-md border border-white/5 animate-float">
+<div class="space-y-1">
+<span class="text-label-sm font-mono-data text-on-surface-variant uppercase">Live Investment Pool</span>
+<div class="text-headline-md font-display-xl text-primary">$42,850,290.00</div>
+</div>
+<div class="grid grid-cols-2 gap-gutter">
+<div class="p-4 bg-white/5 rounded-lg border border-white/5">
+<span class="block text-label-sm font-mono-data text-on-surface-variant">TOTAL ASSETS</span>
+<span class="text-xl font-bold text-on-surface">1,248</span>
+</div>
+<div class="p-4 bg-white/5 rounded-lg border border-white/5">
+<span class="block text-label-sm font-mono-data text-on-surface-variant">AVG ROI</span>
+<span class="text-xl font-bold text-primary">12.4%</span>
+</div>
+</div>
+<div class="w-full bg-white/10 h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[78%] shadow-[0_0_10px_#00d9ff]"></div>
+</div>
+<p class="text-label-sm text-center text-on-surface-variant">78% of current portfolio fully funded</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: HOW IT WORKS (Timeline) -->
+<section class="py-stack-lg bg-surface-dim relative overflow-hidden">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">How ATLAS Works</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Seamlessly navigate from registration to property ownership with our streamlined digital pipeline.</p>
+</div>
+<div class="relative py-12">
+<!-- Timeline Line -->
+<div class="absolute top-[3.75rem] left-0 w-full h-0.5 bg-outline-variant/20"></div>
+<div class="absolute top-[3.75rem] left-0 w-[45%] h-0.5 bg-primary shadow-[0_0_10px_#00d9ff]"></div>
+<div class="grid grid-cols-7 gap-gutter relative z-10">
+<!-- Steps -->
+<div class="text-center group">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary-fixed flex items-center justify-center mx-auto mb-6 border-4 border-surface-dim shadow-[0_0_15px_rgba(0,217,255,0.5)]">
+<span class="font-bold">1</span>
+</div>
+<h4 class="font-bold text-primary mb-2">Create Account</h4>
+<p class="text-label-sm text-on-surface-variant px-2">Verify identity via KYC.</p>
+</div>
+<div class="text-center group">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary-fixed flex items-center justify-center mx-auto mb-6 border-4 border-surface-dim shadow-[0_0_15px_rgba(0,217,255,0.5)]">
+<span class="font-bold">2</span>
+</div>
+<h4 class="font-bold text-primary mb-2">Wallet Link</h4>
+<p class="text-label-sm text-on-surface-variant px-2">Secure digital vault.</p>
+</div>
+<div class="text-center group">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary-fixed flex items-center justify-center mx-auto mb-6 border-4 border-surface-dim shadow-[0_0_15px_rgba(0,217,255,0.5)]">
+<span class="font-bold">3</span>
+</div>
+<h4 class="font-bold text-primary mb-2">Browse Assets</h4>
+<p class="text-label-sm text-on-surface-variant px-2">Expert curated list.</p>
+</div>
+<div class="text-center group">
+<div class="w-12 h-12 rounded-full bg-surface-container-high text-on-surface/40 flex items-center justify-center mx-auto mb-6 border-4 border-surface-dim">
+<span class="font-bold">4</span>
+</div>
+<h4 class="font-bold text-on-surface/40 mb-2">Invest</h4>
+<p class="text-label-sm text-on-surface-variant px-2">Buy fractional shares.</p>
+</div>
+<div class="text-center group">
+<div class="w-12 h-12 rounded-full bg-surface-container-high text-on-surface/40 flex items-center justify-center mx-auto mb-6 border-4 border-surface-dim">
+<span class="font-bold">5</span>
+</div>
+<h4 class="font-bold text-on-surface/40 mb-2">Verification</h4>
+<p class="text-label-sm text-on-surface-variant px-2">Blockchain ledger log.</p>
+</div>
+<div class="text-center group">
+<div class="w-12 h-12 rounded-full bg-surface-container-high text-on-surface/40 flex items-center justify-center mx-auto mb-6 border-4 border-surface-dim">
+<span class="font-bold">6</span>
+</div>
+<h4 class="font-bold text-on-surface/40 mb-2">Earn Yield</h4>
+<p class="text-label-sm text-on-surface-variant px-2">Monthly rent payouts.</p>
+</div>
+<div class="text-center group">
+<div class="w-12 h-12 rounded-full bg-surface-container-high text-on-surface/40 flex items-center justify-center mx-auto mb-6 border-4 border-surface-dim">
+<span class="font-bold">7</span>
+</div>
+<h4 class="font-bold text-on-surface/40 mb-2">Exit/Trade</h4>
+<p class="text-label-sm text-on-surface-variant px-2">Liquid secondary market.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: INVESTMENT UNIVERSE -->
+<section class="py-stack-lg bg-surface-container-lowest">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-headline-lg text-headline-lg">Investment Universe</h2>
+<p class="text-on-surface-variant mt-2">Diversified assets across the global real estate landscape.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 group">
+                    View All Assets 
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="glass group relative overflow-hidden rounded-xl border border-white/5 hover:border-primary/40 transition-all duration-500">
+<div class="h-64 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A luxurious modern residential skyscraper in a futuristic city at sunset. The building features sleek glass walls reflecting the electric cyan and deep blue hues of the sky. The lighting is dramatic and cinematic, emphasizing the architectural elegance and exclusivity of the property. High-end fintech aesthetic with clean lines and premium atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDRG1dE7k7LaXAfYw_b3y8lomue0QIXqonXVwiFDf0zJLxhdyrexnQtSCq8X3LVVNlFsOzKPQxaYRyljVLIgLNunWEK0DfvxIECD-vZVZSBDJv-IWaqOhhg56ukkOTsEoKX_2bDKCbKHEFDyu5Im8j2K30WRxObM-f08YjelMVCdDje30nRGBCyzoK0JA6kLPyUZQZwC7LypvTj5AB8BGBnFN2f33N3PvmtuRXyNfZrKUBOuILzb0WlBJp3F9CH8hZdSl1DGz4cg3bY')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4">
+<span class="bg-primary/20 text-primary-fixed-dim text-label-sm font-mono-data px-3 py-1 rounded-full backdrop-blur-md border border-primary/30">RESIDENTIAL</span>
+</div>
+<div class="relative p-6 -mt-16 glass mx-4 mb-4 rounded-lg">
+<h3 class="font-bold text-xl mb-3">Azure Heights, Mumbai</h3>
+<div class="grid grid-cols-2 gap-4 text-label-sm">
+<div>
+<span class="text-on-surface-variant block uppercase text-[10px]">Min Investment</span>
+<span class="text-on-surface font-bold text-base">$5,000</span>
+</div>
+<div>
+<span class="text-on-surface-variant block uppercase text-[10px]">Projected ROI</span>
+<span class="text-primary font-bold text-base">14.2%</span>
+</div>
+</div>
+<div class="mt-4 pt-4 border-t border-white/5 flex justify-between items-center">
+<span class="text-label-sm font-mono-data text-on-surface-variant">82% Funded</span>
+<div class="w-24 h-1 bg-white/10 rounded-full">
+<div class="w-[82%] h-full bg-primary"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="glass group relative overflow-hidden rounded-xl border border-white/5 hover:border-primary/40 transition-all duration-500">
+<div class="h-64 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A massive, high-tech industrial logistics center with smart solar panels and automated docking systems. The scene is shot in high-contrast night mode with glowing cyan outlines highlighting the building's structure. The environment is vast and productive, symbolizing industrial growth and technological integration in modern real estate." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDVz5xcDdFRE3ao0rQBIqXG1T3sDZX5zRBjB9mKc-san-mr3MDOE3A5P2WHcPiMtvX6fIUBp_jR2OT-SN39Gz5Ytf7OMN2o2p6JBGXjEgPTN3mhv_X4PSBN-Xd4DHdbo6cWigO0xIqWOxZYzCWh-piMN2Az-iW8Y-uGacDuXVddLOrzBYVS9FK6d1kP9qta9o3FM4rltXJhdCF4KNzrrhp0CqKpQj4BWY1Elq3DYG8XwTD8nO7tkdx94wu2UY4qkLSV1_4zbGBu3jKO')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4">
+<span class="bg-secondary/20 text-secondary text-label-sm font-mono-data px-3 py-1 rounded-full backdrop-blur-md border border-secondary/30">INDUSTRIAL</span>
+</div>
+<div class="relative p-6 -mt-16 glass mx-4 mb-4 rounded-lg">
+<h3 class="font-bold text-xl mb-3">Tech-Logistics Hub</h3>
+<div class="grid grid-cols-2 gap-4 text-label-sm">
+<div>
+<span class="text-on-surface-variant block uppercase text-[10px]">Min Investment</span>
+<span class="text-on-surface font-bold text-base">$25,000</span>
+</div>
+<div>
+<span class="text-on-surface-variant block uppercase text-[10px]">Projected ROI</span>
+<span class="text-primary font-bold text-base">18.5%</span>
+</div>
+</div>
+<div class="mt-4 pt-4 border-t border-white/5 flex justify-between items-center">
+<span class="text-label-sm font-mono-data text-on-surface-variant">45% Funded</span>
+<div class="w-24 h-1 bg-white/10 rounded-full">
+<div class="w-[45%] h-full bg-primary"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="glass group relative overflow-hidden rounded-xl border border-white/5 hover:border-primary/40 transition-all duration-500">
+<div class="h-64 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="An expansive aerial view of a smart city development in a coastal corridor. The urban plan is laid out in precise geometric patterns with lush green spaces and intelligent traffic systems. The lighting is clear and bright, emphasizing a vision of future living. Subtle data overlays and glowing network lines suggest a highly connected and lucrative investment opportunity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCro8sPceqzYIGlgZV6UA_XTzR1XA1J2sVJU5Qm3QuXdtdk1grZ4qI86aTYUiilKTxAt9bAH7tKidxMUClu3RNnOOWaMMEUqvVQ-hW12tbSLx8FV4tIuYCn89yIyhdtpNl7K1UIBgnvACgHdxj8uhwFtNtjh_UOmnlI0X51FL2zIFDJjCM1rHXCg18asMGjdG3_o9o7SiNl0tLhkOzGMpLGz8D38GIxcr1MDa3bTn1cQiwxqKbdaJ9nvp6y5cmF8Hf39dYqJGAKic32')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4">
+<span class="bg-primary/20 text-primary-fixed-dim text-label-sm font-mono-data px-3 py-1 rounded-full backdrop-blur-md border border-primary/30">SMART CITY</span>
+</div>
+<div class="relative p-6 -mt-16 glass mx-4 mb-4 rounded-lg">
+<h3 class="font-bold text-xl mb-3">Neo-Corridor Alpha</h3>
+<div class="grid grid-cols-2 gap-4 text-label-sm">
+<div>
+<span class="text-on-surface-variant block uppercase text-[10px]">Min Investment</span>
+<span class="text-on-surface font-bold text-base">$10,000</span>
+</div>
+<div>
+<span class="text-on-surface-variant block uppercase text-[10px]">Projected ROI</span>
+<span class="text-primary font-bold text-base">21.0%</span>
+</div>
+</div>
+<div class="mt-4 pt-4 border-t border-white/5 flex justify-between items-center">
+<span class="text-label-sm font-mono-data text-on-surface-variant">12% Funded</span>
+<div class="w-24 h-1 bg-white/10 rounded-full">
+<div class="w-[12%] h-full bg-primary"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: INTERACTIVE MAP -->
+<section class="py-stack-lg bg-surface-dim relative overflow-hidden">
+<div class="px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-6">Growth Corridors</h2>
+<p class="text-body-lg text-on-surface-variant mb-8">We identify high-growth zones across India, leveraging data science to pinpoint regions with maximum appreciation potential.</p>
+<div class="space-y-4">
+<div class="glass p-4 rounded-lg border-l-4 border-primary">
+<h4 class="font-bold text-primary">Western Corridor</h4>
+<p class="text-label-sm">Mumbai-Pune economic zone. 15% YoY growth.</p>
+</div>
+<div class="glass p-4 rounded-lg border-l-4 border-secondary">
+<h4 class="font-bold text-secondary">Northern Tech Hub</h4>
+<p class="text-label-sm">Gurgaon-Noida belt. 12% rental yield potential.</p>
+</div>
+<div class="glass p-4 rounded-lg border-l-4 border-primary">
+<h4 class="font-bold text-primary">Southern Innovation Valley</h4>
+<p class="text-label-sm">Bangalore-Hyderabad corridor. 18% ROI projected.</p>
+</div>
+</div>
+</div>
+<div class="relative min-h-[500px] flex items-center justify-center">
+<!-- Map Representation -->
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<div class="w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary/20 via-transparent to-transparent"></div>
+</div>
+<div class="w-full h-full bg-center bg-no-repeat bg-contain opacity-60" data-location="India" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBoEWMt83-XBIhSEGLUWV8tOrDLivz2XG8OIGoY_BoBCIRBrsnu_l7Kj_okZI4qXRyJZ2Hojm07dLOsEtbBu3blRF0ChIIhktY3oC0GbkdvRzERFffrX-ojhjHJWsJuNdfePR4PrZmsXuf_dYd0e7UtPxYAFvMkAlp7fzf2q_f6cEKmOkj1TZ6bEABoHsSIqowAV2ZRwGWClRLDchKgRYz05VWFRblcQUH2ImRXvqfaX4NjSDTafprufouzobxPIYla1brSoTW_-QzR')"></div>
+<!-- Animated Pins -->
+<div class="absolute top-1/4 left-1/3 group">
+<div class="w-4 h-4 bg-primary rounded-full animate-ping absolute inset-0"></div>
+<div class="w-4 h-4 bg-primary rounded-full relative z-10 cursor-pointer shadow-[0_0_15px_#00d9ff]"></div>
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 glass px-3 py-1 rounded whitespace-nowrap text-[10px] opacity-0 group-hover:opacity-100 transition-opacity">
+                        New Project: NCR Hub
+                    </div>
+</div>
+<div class="absolute bottom-1/4 left-1/2 group">
+<div class="w-4 h-4 bg-primary rounded-full animate-ping absolute inset-0"></div>
+<div class="w-4 h-4 bg-primary rounded-full relative z-10 cursor-pointer shadow-[0_0_15px_#00d9ff]"></div>
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 glass px-3 py-1 rounded whitespace-nowrap text-[10px] opacity-0 group-hover:opacity-100 transition-opacity">
+                        Fully Funded: BLR Smart Tech
+                    </div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: DIGITAL OWNERSHIP (Holographic NFT) -->
+<section class="py-stack-lg bg-surface-container-low overflow-hidden">
+<div class="px-margin-desktop max-w-container-max mx-auto text-center">
+<h2 class="font-headline-lg text-headline-lg mb-16">Digital Proof of Asset</h2>
+<div class="flex justify-center mb-16">
+<div class="relative w-80 h-[480px] group">
+<!-- Holographic Card -->
+<div class="absolute inset-0 glass-bright rounded-2xl p-6 border-2 border-primary/30 transform rotate-y-12 rotate-x-12 shadow-[0_0_50px_rgba(0,217,255,0.2)] animate-float flex flex-col justify-between overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="w-full h-full bg-[linear-gradient(45deg,transparent_45%,rgba(0,217,255,0.4)_50%,transparent_55%)] bg-[length:200%_200%] animate-[shimmer_3s_infinite]"></div>
+</div>
+<div class="flex justify-between items-start z-10">
+<img alt="Logo" class="w-12 h-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzRLqZhrfjY1EftMW9aM8PwwUmTtcs3l36mY3wIYDxvJlYgtjVH8JyIxJC5uXjW6ubGzucDdSNSccJ8WYH9_M8AM7vmVap2vR8AeJaWZDNrDG-XvhxVa7ir95IdkO-owaiDzaYRlQtmkV9fhGbT3SRnNm-EizWTBxmTOOlNaKbrJRwlRAm6aRTMf-XR9DciOU_uv0NH80EOJ6JBMjQCB8k0gGnqALwQcG_ntLVnUg7RRRo3p1gnFLMEb8VzOSvuXY-hdCbur-DpFFF"/>
+<span class="text-[10px] font-mono-data opacity-50 uppercase">Asset Certificate</span>
+</div>
+<div class="space-y-4 z-10">
+<div class="w-full aspect-square bg-surface-dim rounded-lg border border-white/10 flex items-center justify-center p-4">
+<span class="material-symbols-outlined text-primary text-6xl">token</span>
+</div>
+<div>
+<h4 class="font-bold text-lg">AZURE HEIGHTS #042</h4>
+<p class="text-[10px] font-mono-data text-on-surface-variant">TOKEN ID: AX7928-H4-001</p>
+</div>
+</div>
+<div class="z-10 pt-4 border-t border-white/10">
+<p class="text-[8px] font-mono-data uppercase opacity-50 mb-1">Blockchain Hash</p>
+<p class="text-[10px] font-mono-data truncate">0x71C7656EC7ab88b098defB751B7401B5f6d8976F</p>
+</div>
+</div>
+<!-- Decorative Orbs -->
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary/10 rounded-full blur-3xl animate-pulse"></div>
+<div class="absolute -bottom-10 -left-10 w-32 h-32 bg-secondary/10 rounded-full blur-3xl animate-pulse"></div>
+</div>
+</div>
+<p class="text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                "Every investment is digitally verified and permanently secured on the blockchain, granting you immutable proof of fractional ownership."
+            </p>
+</div>
+</section>
+<!-- SECTION 6: DASHBOARD PREVIEW -->
+<section class="py-stack-lg bg-surface-dim">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="glass p-gutter rounded-2xl border border-white/10 shadow-2xl relative overflow-hidden">
+<div class="flex flex-col md:flex-row gap-gutter">
+<!-- Sidebar Navigation (Dummy) -->
+<div class="hidden md:block w-64 space-y-4 pr-gutter border-r border-white/5">
+<div class="text-primary font-bold text-xl mb-8 px-4">Dashboard</div>
+<div class="p-4 bg-primary/10 text-primary rounded-lg font-bold flex items-center gap-3">
+<span class="material-symbols-outlined">dashboard</span> Portfolio
+                        </div>
+<div class="p-4 hover:bg-white/5 rounded-lg text-on-surface-variant flex items-center gap-3 transition-colors">
+<span class="material-symbols-outlined">analytics</span> Market Watch
+                        </div>
+<div class="p-4 hover:bg-white/5 rounded-lg text-on-surface-variant flex items-center gap-3 transition-colors">
+<span class="material-symbols-outlined">history</span> Transactions
+                        </div>
+<div class="p-4 hover:bg-white/5 rounded-lg text-on-surface-variant flex items-center gap-3 transition-colors">
+<span class="material-symbols-outlined">settings</span> Settings
+                        </div>
+</div>
+<!-- Main Dashboard Content -->
+<div class="flex-1 space-y-stack-md">
+<div class="flex justify-between items-center">
+<h3 class="text-2xl font-bold">Portfolio Overview</h3>
+<div class="flex gap-4">
+<span class="bg-white/5 px-4 py-2 rounded-lg text-label-sm">Sept 2024</span>
+<span class="bg-primary text-on-primary-fixed px-4 py-2 rounded-lg text-label-sm font-bold">Invest More</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<div class="glass p-6 rounded-xl border border-white/5">
+<span class="text-on-surface-variant text-label-sm block mb-2">Total Value</span>
+<div class="text-3xl font-display-xl">$142,500.20</div>
+<div class="text-primary text-label-sm mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">trending_up</span> +8.4% this year
+                                </div>
+</div>
+<div class="glass p-6 rounded-xl border border-white/5 lg:col-span-2">
+<span class="text-on-surface-variant text-label-sm block mb-4">Earnings History</span>
+<div class="h-32 flex items-end gap-1 px-4">
+<div class="flex-1 bg-primary/20 h-[40%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/20 h-[55%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/40 h-[45%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/60 h-[70%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/80 h-[60%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary h-[90%] rounded-t-sm shadow-[0_0_10px_#00d9ff]"></div>
+</div>
+</div>
+</div>
+<div class="glass p-6 rounded-xl border border-white/5 overflow-x-auto">
+<span class="text-on-surface-variant text-label-sm block mb-4 uppercase tracking-widest">Active Assets</span>
+<table class="w-full text-left">
+<thead class="border-b border-white/10">
+<tr class="text-on-surface-variant text-label-sm">
+<th class="pb-3 font-medium">ASSET NAME</th>
+<th class="pb-3 font-medium">TYPE</th>
+<th class="pb-3 font-medium">SHARES</th>
+<th class="pb-3 font-medium">VALUE</th>
+<th class="pb-3 font-medium text-right">STATUS</th>
+</tr>
+</thead>
+<tbody class="text-body-md">
+<tr class="border-b border-white/5 last:border-0">
+<td class="py-4 font-bold">Azure Heights</td>
+<td class="py-4 text-on-surface-variant">Residential</td>
+<td class="py-4">12 Units</td>
+<td class="py-4 font-mono-data">$14,200</td>
+<td class="py-4 text-right"><span class="text-primary text-[10px] bg-primary/10 px-2 py-0.5 rounded border border-primary/20">GROWING</span></td>
+</tr>
+<tr class="border-b border-white/5 last:border-0">
+<td class="py-4 font-bold">Logistics Hub X</td>
+<td class="py-4 text-on-surface-variant">Industrial</td>
+<td class="py-4">50 Units</td>
+<td class="py-4 font-mono-data">$65,000</td>
+<td class="py-4 text-right"><span class="text-primary text-[10px] bg-primary/10 px-2 py-0.5 rounded border border-primary/20">STABLE</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 7: WHY ATLAS -->
+<section class="py-stack-lg px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">The ATLAS Advantage</h2>
+<p class="text-on-surface-variant">Why sophisticated investors choose us for their wealth journey.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="glass p-stack-md rounded-2xl flex gap-6 items-start">
+<div class="w-16 h-16 rounded-xl bg-primary/10 flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-4xl">verified_user</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-3">Absolute Security</h4>
+<p class="text-on-surface-variant">Smart contracts automate every transaction, eliminating middleman risks and ensuring your capital is protected by institutional-grade encryption.</p>
+</div>
+</div>
+<div class="glass p-stack-md rounded-2xl flex gap-6 items-start">
+<div class="w-16 h-16 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-4xl">visibility</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-3">Radical Transparency</h4>
+<p class="text-on-surface-variant">Real-time reporting on property performance, occupancy rates, and expenses. Every penny is accounted for on the public ledger.</p>
+</div>
+</div>
+<div class="glass p-stack-md rounded-2xl flex gap-6 items-start">
+<div class="w-16 h-16 rounded-xl bg-primary/10 flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-4xl">water_drop</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-3">Instant Liquidity</h4>
+<p class="text-on-surface-variant">Exit your position anytime on the ATLAS secondary market. No more waiting 5-7 years to sell traditional real estate assets.</p>
+</div>
+</div>
+<div class="glass p-stack-md rounded-2xl flex gap-6 items-start">
+<div class="w-16 h-16 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-4xl">shield</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-3">Inflation Protection</h4>
+<p class="text-on-surface-variant">Real estate has historically outperformed inflation. Build a fortress of passive income that grows as market prices rise.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 8: INVESTMENT CALCULATOR -->
+<section class="py-stack-lg bg-surface-container-highest">
+<div class="px-margin-desktop max-w-container-max mx-auto glass p-gutter rounded-3xl">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-4">Calculate Your Returns</h2>
+<p class="text-on-surface-variant mb-8">Visualize your portfolio growth over time based on current market trends and historical data.</p>
+<div class="space-y-stack-md">
+<div>
+<div class="flex justify-between mb-4">
+<span class="font-bold">Initial Investment</span>
+<span class="text-primary font-mono-data">$50,000</span>
+</div>
+<input class="w-full h-1 bg-white/10 rounded-lg appearance-none cursor-pointer accent-primary" max="500000" min="5000" step="5000" type="range"/>
+</div>
+<div>
+<div class="flex justify-between mb-4">
+<span class="font-bold">Duration (Years)</span>
+<span class="text-primary font-mono-data">5 Years</span>
+</div>
+<input class="w-full h-1 bg-white/10 rounded-lg appearance-none cursor-pointer accent-primary" max="15" min="1" step="1" type="range"/>
+</div>
+</div>
+</div>
+<div class="bg-surface-dim/50 rounded-2xl p-stack-md text-center border border-primary/20">
+<span class="text-on-surface-variant text-label-sm uppercase tracking-[0.2em]">Projected Portfolio Value</span>
+<div class="text-[64px] font-display-xl text-primary my-4">$114,840</div>
+<div class="flex justify-center gap-stack-md">
+<div>
+<span class="block text-on-surface-variant text-label-sm">Capital Gained</span>
+<span class="text-xl font-bold">+$64,840</span>
+</div>
+<div class="w-px h-12 bg-white/10"></div>
+<div>
+<span class="block text-on-surface-variant text-label-sm">Avg Monthly Yield</span>
+<span class="text-xl font-bold text-primary">$1,080</span>
+</div>
+</div>
+<p class="text-[10px] text-on-surface-variant mt-8 italic">*Based on current average ROI of 12.4%. Past performance does not guarantee future results.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 9: EDUCATION HUB -->
+<section class="py-stack-lg">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-center mb-16">Education Hub</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="glass p-6 rounded-xl hover:bg-white/5 transition-all group">
+<div class="text-primary mb-4">
+<span class="material-symbols-outlined text-3xl">hub</span>
+</div>
+<h4 class="font-bold mb-2 group-hover:text-primary transition-colors">Blockchain Basics</h4>
+<p class="text-label-sm text-on-surface-variant">How tokenization is changing real estate for the better.</p>
+</div>
+<div class="glass p-6 rounded-xl hover:bg-white/5 transition-all group">
+<div class="text-primary mb-4">
+<span class="material-symbols-outlined text-3xl">query_stats</span>
+</div>
+<h4 class="font-bold mb-2 group-hover:text-primary transition-colors">Market Trends 2024</h4>
+<p class="text-label-sm text-on-surface-variant">Data-driven analysis of Indian emerging property markets.</p>
+</div>
+<div class="glass p-6 rounded-xl hover:bg-white/5 transition-all group">
+<div class="text-primary mb-4">
+<span class="material-symbols-outlined text-3xl">account_balance_wallet</span>
+</div>
+<h4 class="font-bold mb-2 group-hover:text-primary transition-colors">Tax Efficiency</h4>
+<p class="text-label-sm text-on-surface-variant">Navigating capital gains in digital real estate portfolios.</p>
+</div>
+<div class="glass p-6 rounded-xl hover:bg-white/5 transition-all group">
+<div class="text-primary mb-4">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<h4 class="font-bold mb-2 group-hover:text-primary transition-colors">Investment Psychology</h4>
+<p class="text-label-sm text-on-surface-variant">Building long-term wealth mindset for digital assets.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 10: TESTIMONIALS -->
+<section class="py-stack-lg bg-surface-container-low">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-center mb-16">The Investor's Verdict</h2>
+<div class="flex overflow-x-auto pb-8 gap-gutter snap-x no-scrollbar">
+<div class="flex-shrink-0 w-[400px] glass p-stack-md rounded-2xl snap-center border border-white/10">
+<div class="flex gap-1 text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic mb-6">"ATLAS has completely simplified how I think about real estate. I used to think I needed millions to own premium land. Now I own pieces of three different high-rises with the click of a button."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-bright border border-white/10"></div>
+<div>
+<p class="font-bold">Rahul Varma</p>
+<p class="text-[10px] uppercase text-on-surface-variant">Tech Entrepreneur, Mumbai</p>
+</div>
+</div>
+</div>
+<div class="flex-shrink-0 w-[400px] glass p-stack-md rounded-2xl snap-center border border-white/10">
+<div class="flex gap-1 text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic mb-6">"The transparency is unmatched. Being able to see the rental income drop into my wallet every month is incredible. This is the future of wealth management."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-bright border border-white/10"></div>
+<div>
+<p class="font-bold">Ananya Sharma</p>
+<p class="text-[10px] uppercase text-on-surface-variant">Finance Lead, Delhi</p>
+</div>
+</div>
+</div>
+<div class="flex-shrink-0 w-[400px] glass p-stack-md rounded-2xl snap-center border border-white/10">
+<div class="flex gap-1 text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic mb-6">"Liquidating a traditional property takes months. With ATLAS, I sold a portion of my portfolio in 15 minutes to fund another investment. Total game changer."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-bright border border-white/10"></div>
+<div>
+<p class="font-bold">Vikram Mehta</p>
+<p class="text-[10px] uppercase text-on-surface-variant">NRI Investor, Dubai</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 11: PARTNERS MARQUEE -->
+<section class="py-12 bg-surface-dim overflow-hidden opacity-50">
+<div class="flex whitespace-nowrap animate-marquee">
+<div class="flex items-center gap-24 mx-12">
+<span class="text-2xl font-bold text-on-surface grayscale">BLOCKTRUST</span>
+<span class="text-2xl font-bold text-on-surface grayscale">PRIME ESTATE</span>
+<span class="text-2xl font-bold text-on-surface grayscale">GLOBAL LEDGER</span>
+<span class="text-2xl font-bold text-on-surface grayscale">INDUS VENTURES</span>
+<span class="text-2xl font-bold text-on-surface grayscale">SKYLINE CAP</span>
+</div>
+<div class="flex items-center gap-24 mx-12">
+<span class="text-2xl font-bold text-on-surface grayscale">BLOCKTRUST</span>
+<span class="text-2xl font-bold text-on-surface grayscale">PRIME ESTATE</span>
+<span class="text-2xl font-bold text-on-surface grayscale">GLOBAL LEDGER</span>
+<span class="text-2xl font-bold text-on-surface grayscale">INDUS VENTURES</span>
+<span class="text-2xl font-bold text-on-surface grayscale">SKYLINE CAP</span>
+</div>
+</div>
+</section>
+<!-- SECTION 12: FINAL CTA -->
+<section class="relative py-24 px-margin-desktop overflow-hidden text-center">
+<div class="absolute inset-0 bg-surface-container-lowest">
+<div class="absolute inset-0 opacity-30" style="background-image: radial-gradient(#00d9ff 1px, transparent 1px); background-size: 40px 40px;"></div>
+</div>
+<div class="relative z-10 max-w-3xl mx-auto space-y-stack-md">
+<h2 class="font-headline-lg text-headline-lg">Start Building Your Real Estate Portfolio Today.</h2>
+<p class="text-body-lg text-on-surface-variant">Join 50,000+ investors who are already securing their financial future with digital property ownership.</p>
+<div class="pt-stack-md flex justify-center gap-gutter">
+<button class="bg-primary text-on-primary-fixed px-12 py-5 rounded-lg font-bold text-lg hover:shadow-[0_0_40px_rgba(0,217,255,0.5)] transition-all transform hover:-translate-y-1">
+                    Join The Revolution
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-stack-lg bg-surface-dim dark:bg-surface-dim border-t border-outline-variant/20 flat no shadows">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1 space-y-4">
+<div class="font-display-xl text-headline-md text-primary">ATLAS</div>
+<p class="text-label-sm text-on-surface-variant max-w-xs">Pioneering fractional real estate ownership through blockchain security and financial transparency.</p>
+</div>
+<div class="space-y-4">
+<h5 class="font-bold text-on-surface">Explore</h5>
+<ul class="space-y-2">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Residential</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Commercial</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Industrial</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Land Banks</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h5 class="font-bold text-on-surface">Resources</h5>
+<ul class="space-y-2">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Legal</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Risk Disclosures</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Investor Guidelines</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Newsletter Signup</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h5 class="font-bold text-on-surface">Contact</h5>
+<ul class="space-y-2">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Support Center</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Schedule a Call</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+<div class="flex gap-4 pt-2">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer">public</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer">chat</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer">mail</span>
+</div>
+</div>
+</div>
+<div class="px-margin-desktop max-w-container-max mx-auto mt-stack-lg pt-stack-md border-t border-white/5 text-center">
+<p class="text-label-sm text-on-surface-variant">© 2024 ATLAS Fractional Real Estate. All rights reserved. Built on Blockchain.</p>
+</div>
+</footer>
+<style>
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 30s linear infinite;
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .rotate-x-12 { transform: rotateX(12deg); }
+        .rotate-y-12 { transform: rotateY(12deg); }
+    </style>
+<script>
+        // Micro-interaction for parallax effect on the glass card in hero
+        document.addEventListener('mousemove', (e) => {
+            const card = document.querySelector('.animate-float');
+            if (card) {
+                const x = (window.innerWidth / 2 - e.pageX) / 50;
+                const y = (window.innerHeight / 2 - e.pageY) / 50;
+                card.style.transform = `rotateY(${x}deg) rotateX(${y}deg) translateY(${Math.sin(Date.now() / 1000) * 10}px)`;
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>ATLAS | Fractional Real Estate Co-Ownership Platform</title>
+  <meta name="description"
+    content="ATLAS empowers investors to own shares in prime commercial and residential real estate across India starting from ₹10,000. Earn monthly rent and long-term land appreciation." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-dim": "#0a1118",
+            "surface-container-low": "#101c29",
+            "surface-container": "#142233",
+            "surface-container-high": "#192a3e",
+            "surface-container-highest": "#20344d",
+            "surface-bright": "#28405e",
+            "on-surface": "#dde4e6",
+            "on-surface-variant": "#bbc9ce",
+            "primary": "#afecff",
+            "primary-container": "#00d9ff",
+            "on-primary-fixed": "#001f26",
+            "gold-accent": "#fbbf24",
+            "secondary": "#b9c5f3",
+            "secondary-container": "#39456c",
+            "outline-variant": "#3c494d",
+            "background": "#0a1118"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "2xl": "1rem",
+            "3xl": "1.5rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "unit": "8px",
+            "container-max": "1280px",
+            "gutter": "24px",
+            "margin-desktop": "64px",
+            "margin-mobile": "20px",
+            "stack-sm": "12px",
+            "stack-md": "24px",
+            "stack-lg": "48px"
+          },
+          fontFamily: {
+            "sans": ["Plus Jakarta Sans", "sans-serif"],
+            "mono-data": ["Geist", "monospace"]
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body
+  class="bg-background text-on-surface antialiased font-sans selection:bg-primary-container selection:text-on-primary-fixed">
+
+  <!-- ================= TOP NAVIGATION BAR ================= -->
+  <nav
+    class="sticky top-0 w-full z-[100] bg-surface-dim/80 backdrop-blur-[20px] border-b border-white/10 transition-all duration-300">
+    <div
+      class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto h-20">
+      <a href="#" class="flex items-center gap-3 group">
+        <img alt="ATLAS Logo" class="h-10 w-auto group-hover:scale-105 transition-transform"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzRLqZhrfjY1EftMW9aM8PwwUmTtcs3l36mY3wIYDxvJlYgtjVH8JyIxJC5uXjW6ubGzucDdSNSccJ8WYH9_M8AM7vmVap2vR8AeJaWZDNrDG-XvhxVa7ir95IdkO-owaiDzaYRlQtmkV9fhGbT3SRnNm-EizWTBxmTOOlNaKbrJRwlRAm6aRTMf-XR9DciOU_uv0NH80EOJ6JBMjQCB8k0gGnqALwQcG_ntLVnUg7RRRo3p1gnFLMEb8VzOSvuXY-hdCbur-DpFFF" />
+        <span class="font-bold text-2xl tracking-tighter text-primary neon-glow">ATLAS</span>
+      </a>
+
+      <div class="hidden lg:flex items-center gap-8 text-sm font-medium">
+        <a class="nav-link text-primary active" href="#investments">Explore Properties</a>
+        <a class="nav-link text-on-surface-variant hover:text-primary transition-colors" href="#how-it-works">How It
+          Works</a>
+        <a class="nav-link text-on-surface-variant hover:text-primary transition-colors" href="#corridors">Growth
+          Corridors</a>
+        <a class="nav-link text-on-surface-variant hover:text-primary transition-colors" href="#calculator">ROI
+          Calculator</a>
+        <a class="nav-link text-on-surface-variant hover:text-primary transition-colors" href="#faq">FAQs</a>
+        <a class="nav-link text-on-surface-variant hover:text-primary transition-colors trigger-demo-modal"
+          href="#">Watch Demo</a>
+      </div>
+
+      <!-- Join Atlas Button: Visible but NOT accessible/clickable -->
+      <div class="flex items-center gap-4">
+        <button title="Registration opening soon"
+          class="disabled-btn bg-primary/20 text-on-surface/50 border border-primary/20 px-5 py-2.5 rounded-full font-bold cursor-not-allowed opacity-70 flex items-center gap-2 select-none pointer-events-none"
+          disabled>
+          <span class="material-symbols-outlined text-lg">domain</span>
+          Join Atlas
+          <span
+            class="text-[10px] uppercase font-mono-data bg-amber-500/20 text-amber-300 px-2 py-0.5 rounded-full border border-amber-500/30">Soon</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION (BUILDINGS & INFRASTRUCTURE SHADER) ================= -->
+  <section class="relative min-h-[92vh] flex items-center justify-center overflow-hidden pt-12 pb-16">
+    <!-- WebGL Architectural Building Shader Canvas -->
+    <div class="absolute inset-0 w-full h-full opacity-70 pointer-events-none z-0">
+      <canvas id="shader-hero-canvas" class="w-full h-full block"></canvas>
+    </div>
+
+    <!-- Particle Overlay Canvas -->
+    <div class="absolute inset-0 w-full h-full pointer-events-none z-0">
+      <canvas id="particle-overlay-canvas" class="w-full h-full block"></canvas>
+    </div>
+
+    <div
+      class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+      <!-- Hero Left Text Column (Shorter & Easier Copy) -->
+      <div class="lg:col-span-7 space-y-8 text-left">
+        <div
+          class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/30 text-primary font-mono-data text-xs uppercase tracking-widest backdrop-blur-md">
+          <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+          Real Estate Co-Ownership Platform
+        </div>
+
+        <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-[1.1] tracking-tight">
+          Real Estate Investing, <br />
+          <span class="gradient-text neon-glow">Made Simple.</span>
+        </h1>
+
+        <p class="text-lg md:text-xl text-on-surface-variant max-w-xl leading-relaxed">
+          Own shares in top commercial and residential properties across India. Start small, earn monthly rental income,
+          and grow your wealth easily.
+        </p>
+
+        <div class="flex flex-wrap gap-4 pt-4">
+          <a href="#investments"
+            class="bg-primary text-on-primary-fixed px-8 py-4 rounded-xl font-bold hover:shadow-[0_0_35px_rgba(0,217,255,0.6)] hover:scale-[1.02] active:scale-95 transition-all duration-300 flex items-center gap-2">
+            Browse Properties
+            <span class="material-symbols-outlined text-lg">arrow_forward</span>
+          </a>
+          <button
+            class="trigger-demo-modal glass border border-white/15 px-7 py-4 rounded-xl font-bold flex items-center gap-2 hover:bg-white/10 transition-all duration-300">
+            <span class="material-symbols-outlined text-primary text-2xl">play_circle</span>
+            Watch Demo
+          </button>
+        </div>
+
+        <div
+          class="pt-6 border-t border-white/10 flex items-center gap-8 text-sm font-mono-data text-on-surface-variant">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-amber-400">domain</span>
+            Commercial & Residential
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary">currency_rupee</span>
+            Start from ₹10,000
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Right Floating 3D Parallax Glass Card -->
+      <div class="lg:col-span-5 w-full max-w-md mx-auto">
+        <div class="tilt-card glass p-8 rounded-3xl space-y-6 border border-white/15 animate-float neon-border"
+          data-tilt-factor="16">
+          <div class="flex justify-between items-center pb-4 border-b border-white/10">
+            <span class="text-xs font-mono-data text-on-surface-variant uppercase tracking-widest">Active Property
+              Allocation</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 text-[11px] font-mono-data border border-emerald-500/30 flex items-center gap-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> LIVE RE-BALANCING
+            </span>
+          </div>
+
+          <div>
+            <!-- Rupee Symbol Figures -->
+            <div id="hero-live-pool"
+              class="text-3xl md:text-4xl font-extrabold font-mono-data text-primary tracking-tight transition-all duration-300">
+              ₹42,85,02,900
+            </div>
+            <p class="text-xs text-on-surface-variant mt-1">Total active property asset value</p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div class="p-4 bg-white/5 rounded-2xl border border-white/5">
+              <span class="block text-[11px] font-mono-data text-on-surface-variant uppercase mb-1">TOTAL
+                PROPERTIES</span>
+              <span class="text-2xl font-bold text-on-surface">1,248</span>
+            </div>
+            <div class="p-4 bg-white/5 rounded-2xl border border-white/5">
+              <span class="block text-[11px] font-mono-data text-on-surface-variant uppercase mb-1">AVG RENTAL
+                ROI</span>
+              <span class="text-2xl font-bold text-amber-400">12.4%</span>
+            </div>
+          </div>
+
+          <div class="space-y-2 pt-2">
+            <div class="flex justify-between text-xs font-mono-data text-on-surface-variant">
+              <span>Current Portfolio Funded</span>
+              <span class="text-primary font-bold">78%</span>
+            </div>
+            <div class="w-full bg-white/10 h-2.5 rounded-full overflow-hidden p-0.5 border border-white/5">
+              <div
+                class="bg-gradient-to-r from-primary-container to-primary h-full rounded-full shadow-[0_0_12px_#00d9ff]"
+                style="width: 78%"></div>
+            </div>
+            <p class="text-[11px] text-center text-on-surface-variant pt-1">3,420 Indian investors joined this month</p>
+          </div>
+
+          <button
+            class="w-full bg-primary/10 border border-primary/30 text-primary py-3 rounded-xl font-bold text-sm transition-all duration-300 flex items-center justify-center gap-2 cursor-default">
+            Verified Property Deeds
+            <span class="material-symbols-outlined text-sm">domain</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SECTION 2: HOW IT WORKS ================= -->
+  <section id="how-it-works" class="py-24 bg-surface-dim relative overflow-hidden border-t border-white/5">
+    <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+      <div class="text-center mb-16">
+        <span class="text-xs font-mono-data text-primary uppercase tracking-widest">Simple & Transparent</span>
+        <h2 class="text-3xl md:text-5xl font-extrabold mt-2">How ATLAS Works</h2>
+        <p class="text-on-surface-variant max-w-2xl mx-auto mt-4">Start owning real estate in 7 simple steps.</p>
+      </div>
+
+      <div class="relative py-8">
+        <!-- Connecting Line -->
+        <div class="hidden lg:block absolute top-[4rem] left-8 right-8 h-0.5 bg-white/10"></div>
+        <div class="hidden lg:block absolute top-[4rem] left-8 w-[45%] h-0.5 bg-primary shadow-[0_0_10px_#00d9ff]">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-6 relative z-10">
+
+          <div class="glass p-5 rounded-2xl text-center group hover:border-primary/40 transition-all">
+            <div
+              class="w-12 h-12 rounded-full bg-primary text-on-primary-fixed flex items-center justify-center mx-auto mb-4 font-bold shadow-[0_0_15px_rgba(0,217,255,0.5)]">
+              1</div>
+            <h4 class="font-bold text-primary mb-1 text-sm">Sign Up</h4>
+            <p class="text-xs text-on-surface-variant">Instant profile setup & KYC.</p>
+          </div>
+
+          <div class="glass p-5 rounded-2xl text-center group hover:border-primary/40 transition-all">
+            <div
+              class="w-12 h-12 rounded-full bg-primary text-on-primary-fixed flex items-center justify-center mx-auto mb-4 font-bold shadow-[0_0_15px_rgba(0,217,255,0.5)]">
+              2</div>
+            <h4 class="font-bold text-primary mb-1 text-sm">Verify ID</h4>
+            <p class="text-xs text-on-surface-variant">Secure investor verification.</p>
+          </div>
+
+          <div class="glass p-5 rounded-2xl text-center group hover:border-primary/40 transition-all">
+            <div
+              class="w-12 h-12 rounded-full bg-primary text-on-primary-fixed flex items-center justify-center mx-auto mb-4 font-bold shadow-[0_0_15px_rgba(0,217,255,0.5)]">
+              3</div>
+            <h4 class="font-bold text-primary mb-1 text-sm">Browse Properties</h4>
+            <p class="text-xs text-on-surface-variant">Select high-yield assets.</p>
+          </div>
+
+          <div class="glass p-5 rounded-2xl text-center group hover:border-primary/40 transition-all">
+            <div
+              class="w-12 h-12 rounded-full bg-surface-container-high text-on-surface/50 flex items-center justify-center mx-auto mb-4 font-bold border border-white/10">
+              4</div>
+            <h4 class="font-bold text-on-surface mb-1 text-sm">Buy Shares</h4>
+            <p class="text-xs text-on-surface-variant">Invest starting from ₹10,000.</p>
+          </div>
+
+          <div class="glass p-5 rounded-2xl text-center group hover:border-primary/40 transition-all">
+            <div
+              class="w-12 h-12 rounded-full bg-surface-container-high text-on-surface/50 flex items-center justify-center mx-auto mb-4 font-bold border border-white/10">
+              5</div>
+            <h4 class="font-bold text-on-surface mb-1 text-sm">Get Legal Deed</h4>
+            <p class="text-xs text-on-surface-variant">Registered co-ownership title.</p>
+          </div>
+
+          <div class="glass p-5 rounded-2xl text-center group hover:border-primary/40 transition-all">
+            <div
+              class="w-12 h-12 rounded-full bg-surface-container-high text-on-surface/50 flex items-center justify-center mx-auto mb-4 font-bold border border-white/10">
+              6</div>
+            <h4 class="font-bold text-on-surface mb-1 text-sm">Earn Monthly Rent</h4>
+            <p class="text-xs text-on-surface-variant">Direct bank dividend payouts.</p>
+          </div>
+
+          <div class="glass p-5 rounded-2xl text-center group hover:border-primary/40 transition-all">
+            <div
+              class="w-12 h-12 rounded-full bg-surface-container-high text-on-surface/50 flex items-center justify-center mx-auto mb-4 font-bold border border-white/10">
+              7</div>
+            <h4 class="font-bold text-on-surface mb-1 text-sm">Sell Anytime</h4>
+            <p class="text-xs text-on-surface-variant">Liquid property marketplace.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 3: INVESTMENT UNIVERSE ================= -->
+  <section id="investments" class="py-24 bg-surface-container-low relative">
+    <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
+        <div>
+          <span class="text-xs font-mono-data text-primary uppercase tracking-widest">Verified Assets</span>
+          <h2 class="text-3xl md:text-5xl font-extrabold mt-2">Explore Properties</h2>
+          <p class="text-on-surface-variant mt-2">High-growth commercial towers, residential flats, and land plots in
+            India.</p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap gap-2">
+          <button
+            class="asset-filter-btn px-5 py-2.5 rounded-full text-xs font-mono-data uppercase bg-primary text-on-primary-fixed font-bold transition-all"
+            data-filter="ALL">All Properties</button>
+          <button
+            class="asset-filter-btn px-5 py-2.5 rounded-full text-xs font-mono-data uppercase glass text-on-surface-variant hover:text-primary transition-all"
+            data-filter="RESIDENTIAL">Residential</button>
+          <button
+            class="asset-filter-btn px-5 py-2.5 rounded-full text-xs font-mono-data uppercase glass text-on-surface-variant hover:text-primary transition-all"
+            data-filter="INDUSTRIAL">Industrial</button>
+          <button
+            class="asset-filter-btn px-5 py-2.5 rounded-full text-xs font-mono-data uppercase glass text-on-surface-variant hover:text-primary transition-all"
+            data-filter="SMART CITY">Smart City</button>
+          <button
+            class="asset-filter-btn px-5 py-2.5 rounded-full text-xs font-mono-data uppercase glass text-on-surface-variant hover:text-primary transition-all"
+            data-filter="COMMERCIAL">Commercial</button>
+          <button
+            class="asset-filter-btn px-5 py-2.5 rounded-full text-xs font-mono-data uppercase glass text-on-surface-variant hover:text-primary transition-all"
+            data-filter="LAND BANK">Land Bank</button>
+        </div>
+      </div>
+
+      <!-- Assets Grid Container (Real High-Res Building & Land Images) -->
+      <div id="assets-grid-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 4: INTERACTIVE MAP ================= -->
+  <section id="corridors" class="py-24 bg-surface-dim relative overflow-hidden border-t border-white/5">
+    <div
+      class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+      <div class="lg:col-span-5 space-y-6">
+        <span class="text-xs font-mono-data text-primary uppercase tracking-widest">Location Analysis</span>
+        <h2 class="text-3xl md:text-5xl font-extrabold">Growth Corridors</h2>
+        <p class="text-on-surface-variant leading-relaxed">We select properties in high-growth Indian economic corridors
+          to ensure high rental demand and land value appreciation.</p>
+
+        <div class="space-y-4 pt-2">
+          <div class="glass p-5 rounded-xl border-l-4 border-primary">
+            <h4 id="map-info-title" class="font-bold text-primary text-lg">Western Financial Corridor</h4>
+            <p id="map-info-desc" class="text-xs text-on-surface-variant mt-1">Mumbai-Pune economic zone with high
+              residential and commercial lease demand.</p>
+            <span id="map-info-yield" class="inline-block mt-2 text-xs font-mono-data text-amber-400 font-bold">15.4%
+              Annual Yield</span>
+          </div>
+        </div>
+
+        <p class="text-xs text-on-surface-variant font-mono-data flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-sm">touch_app</span> Click pins on the map to inspect
+          city growth statistics.
+        </p>
+      </div>
+
+      <!-- Map Hotspot Interactive Graphics -->
+      <div
+        class="lg:col-span-7 relative min-h-[420px] glass rounded-3xl p-6 border border-white/10 flex items-center justify-center overflow-hidden">
+        <div
+          class="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(0,217,255,0.15)_0%,_transparent_70%)] pointer-events-none">
+        </div>
+        <div class="w-full h-full bg-center bg-no-repeat bg-contain opacity-70 min-h-[380px]"
+          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBoEWMt83-XBIhSEGLUWV8tOrDLivz2XG8OIGoY_BoBCIRBrsnu_l7Kj_okZI4qXRyJZ2Hojm07dLOsEtbBu3blRF0ChIIhktY3oC0GbkdvRzERFffrX-ojhjHJWsJuNdfePR4PrZmsXuf_dYd0e7UtPxYAFvMkAlp7fzf2q_f6cEKmOkj1TZ6bEABoHsSIqowAV2ZRwGWClRLDchKgRYz05VWFRblcQUH2ImRXvqfaX4NjSDTafprufouzobxPIYla1brSoTW_-QzR')">
+        </div>
+
+        <!-- Hotspot Pin 1: NCR -->
+        <div class="map-pin-hotspot map-pin absolute top-1/4 left-1/3 cursor-pointer group" data-region="ncr">
+          <div class="w-5 h-5 bg-primary rounded-full animate-ping absolute inset-0 opacity-75"></div>
+          <div
+            class="w-5 h-5 bg-primary rounded-full relative z-10 shadow-[0_0_20px_#00d9ff] border-2 border-surface-dim">
+          </div>
+          <div
+            class="absolute bottom-7 left-1/2 -translate-x-1/2 glass px-3 py-1.5 rounded-lg text-[11px] font-mono-data whitespace-nowrap opacity-90 group-hover:opacity-100 transition-opacity border border-primary/40">
+            NCR Commercial Hub
+          </div>
+        </div>
+
+        <!-- Hotspot Pin 2: Mumbai -->
+        <div
+          class="map-pin-hotspot map-pin absolute top-1/2 left-1/4 cursor-pointer group ring-4 ring-primary rounded-full"
+          data-region="mumbai">
+          <div class="w-5 h-5 bg-primary rounded-full animate-ping absolute inset-0 opacity-75"></div>
+          <div
+            class="w-5 h-5 bg-primary rounded-full relative z-10 shadow-[0_0_20px_#00d9ff] border-2 border-surface-dim">
+          </div>
+          <div
+            class="absolute bottom-7 left-1/2 -translate-x-1/2 glass px-3 py-1.5 rounded-lg text-[11px] font-mono-data whitespace-nowrap opacity-90 group-hover:opacity-100 transition-opacity border border-primary/40">
+            Mumbai Luxury
+          </div>
+        </div>
+
+        <!-- Hotspot Pin 3: BLR -->
+        <div class="map-pin-hotspot map-pin absolute bottom-1/4 left-1/2 cursor-pointer group" data-region="blr">
+          <div class="w-5 h-5 bg-primary rounded-full animate-ping absolute inset-0 opacity-75"></div>
+          <div
+            class="w-5 h-5 bg-primary rounded-full relative z-10 shadow-[0_0_20px_#00d9ff] border-2 border-surface-dim">
+          </div>
+          <div
+            class="absolute bottom-7 left-1/2 -translate-x-1/2 glass px-3 py-1.5 rounded-lg text-[11px] font-mono-data whitespace-nowrap opacity-90 group-hover:opacity-100 transition-opacity border border-primary/40">
+            Bangalore IT Corridor
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SECTION 5: DIGITAL PROOF (SHARE CERTIFICATE) ================= -->
+  <section class="py-24 bg-surface-container-low overflow-hidden relative border-t border-white/5">
+    <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center">
+      <span class="text-xs font-mono-data text-primary uppercase tracking-widest">Legal Ownership</span>
+      <h2 class="text-3xl md:text-5xl font-extrabold mt-2 mb-12">Property Share Certificate</h2>
+
+      <div class="flex justify-center mb-12">
+        <div id="holographic-nft-card"
+          class="relative w-80 sm:w-88 h-[480px] cursor-pointer transition-transform duration-300">
+          <!-- Card Body -->
+          <div
+            class="absolute inset-0 glass-bright rounded-3xl p-7 border-2 border-primary/40 flex flex-col justify-between overflow-hidden shadow-[0_0_60px_rgba(0,217,255,0.25)]">
+            <div
+              class="shimmer-overlay absolute inset-0 pointer-events-none opacity-30 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-white via-primary/20 to-transparent">
+            </div>
+
+            <div class="flex justify-between items-center z-10">
+              <img alt="Logo" class="w-10 h-10"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzRLqZhrfjY1EftMW9aM8PwwUmTtcs3l36mY3wIYDxvJlYgtjVH8JyIxJC5uXjW6ubGzucDdSNSccJ8WYH9_M8AM7vmVap2vR8AeJaWZDNrDG-XvhxVa7ir95IdkO-owaiDzaYRlQtmkV9fhGbT3SRnNm-EizWTBxmTOOlNaKbrJRwlRAm6aRTMf-XR9DciOU_uv0NH80EOJ6JBMjQCB8k0gGnqALwQcG_ntLVnUg7RRRo3p1gnFLMEb8VzOSvuXY-hdCbur-DpFFF" />
+              <span
+                class="text-[11px] font-mono-data bg-primary/20 text-primary border border-primary/30 px-3 py-1 rounded-full uppercase">Legally
+                Verified Deed</span>
+            </div>
+
+            <div class="space-y-4 z-10 my-auto">
+              <div
+                class="w-full aspect-video bg-surface-dim rounded-2xl border border-white/10 flex items-center justify-center relative overflow-hidden">
+                <span class="material-symbols-outlined text-primary text-6xl neon-glow">verified_user</span>
+                <div
+                  class="absolute bottom-2 left-2 text-[10px] font-mono-data text-on-surface-variant bg-black/40 px-2 py-0.5 rounded">
+                  OWNERSHIP: 50.0 SHARES</div>
+              </div>
+
+              <div class="text-left">
+                <h4 class="font-bold text-xl text-on-surface">AZURE HEIGHTS #042</h4>
+                <p class="text-xs font-mono-data text-primary mt-0.5">DEED CERTIFICATE: AX7928-H4-001</p>
+              </div>
+            </div>
+
+            <div class="z-10 pt-4 border-t border-white/10 text-left space-y-1">
+              <p class="text-[10px] font-mono-data uppercase text-on-surface-variant">REGISTERED PROPERTY RECORD ID</p>
+              <p class="text-xs font-mono-data text-on-surface truncate">REG-DEED-2026-MUM-71C765</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-lg text-on-surface-variant max-w-2xl mx-auto leading-relaxed">
+        "Every investment is backed by registered legal property documentation, granting you verified co-ownership
+        rights and monthly rental returns."
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 6: DASHBOARD PREVIEW ================= -->
+  <section class="py-24 bg-surface-dim border-t border-white/5">
+    <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+      <div class="text-center mb-12">
+        <span class="text-xs font-mono-data text-primary uppercase tracking-widest">Property Dashboard</span>
+        <h2 class="text-3xl md:text-5xl font-extrabold mt-2">Investor Portal Preview</h2>
+      </div>
+
+      <div class="glass p-6 md:p-8 rounded-3xl border border-white/10 shadow-2xl overflow-hidden">
+        <div class="flex flex-col lg:flex-row gap-8">
+
+          <!-- Sidebar Nav (Preview) -->
+          <div class="lg:w-64 space-y-3 lg:pr-6 lg:border-r border-white/10">
+            <div class="text-primary font-bold text-lg px-4 mb-4 flex items-center gap-2">
+              <span class="material-symbols-outlined">space_dashboard</span> Control Center
+            </div>
+            <button
+              class="dash-tab-btn w-full p-3.5 bg-primary/10 text-primary rounded-xl font-bold flex items-center gap-3 text-sm transition-colors">
+              <span class="material-symbols-outlined">dashboard</span> Portfolio Overview
+            </button>
+            <button
+              class="dash-tab-btn w-full p-3.5 hover:bg-white/5 text-on-surface-variant rounded-xl flex items-center gap-3 text-sm transition-colors">
+              <span class="material-symbols-outlined">analytics</span> Market Watch
+            </button>
+            <button
+              class="dash-tab-btn w-full p-3.5 hover:bg-white/5 text-on-surface-variant rounded-xl flex items-center gap-3 text-sm transition-colors">
+              <span class="material-symbols-outlined">history</span> Rental Payouts
+            </button>
+            <button
+              class="dash-tab-btn w-full p-3.5 hover:bg-white/5 text-on-surface-variant rounded-xl flex items-center gap-3 text-sm transition-colors">
+              <span class="material-symbols-outlined">settings</span> Account Settings
+            </button>
+          </div>
+
+          <!-- Main Dashboard Mockup Content -->
+          <div class="flex-1 space-y-6">
+            <div class="flex flex-col sm:flex-row justify-between sm:items-center gap-4">
+              <div>
+                <h3 class="text-2xl font-bold">Property Portfolio Balance</h3>
+                <p class="text-xs text-on-surface-variant font-mono-data">Live valuation updated 2 mins ago</p>
+              </div>
+              <div class="flex gap-3">
+                <span
+                  class="bg-white/5 px-4 py-2 rounded-xl text-xs font-mono-data flex items-center gap-2 border border-white/10">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Verified Investor
+                </span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="glass p-6 rounded-2xl border border-white/5">
+                <span class="text-on-surface-variant text-xs font-mono-data uppercase block mb-1">Total Valuation</span>
+                <div class="text-3xl font-bold font-mono-data">₹14,25,000</div>
+                <div class="text-emerald-400 text-xs font-mono-data mt-2 flex items-center gap-1">
+                  <span class="material-symbols-outlined text-sm">trending_up</span> +14.2% total appreciation
+                </div>
+              </div>
+
+              <div class="glass p-6 rounded-2xl border border-white/5 md:col-span-2">
+                <div class="flex justify-between items-center mb-3">
+                  <span class="text-on-surface-variant text-xs font-mono-data uppercase">Monthly Rent Dividends</span>
+                  <span class="text-xs text-amber-400 font-mono-data">AVG ₹14,200/mo</span>
+                </div>
+                <div class="h-28 flex items-end gap-2 pt-2">
+                  <div class="flex-1 bg-primary/20 h-[40%] rounded-t-lg"></div>
+                  <div class="flex-1 bg-primary/20 h-[55%] rounded-t-lg"></div>
+                  <div class="flex-1 bg-primary/40 h-[45%] rounded-t-lg"></div>
+                  <div class="flex-1 bg-primary/60 h-[70%] rounded-t-lg"></div>
+                  <div class="flex-1 bg-primary/80 h-[60%] rounded-t-lg"></div>
+                  <div class="flex-1 bg-primary h-[95%] rounded-t-lg shadow-[0_0_12px_#00d9ff]"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Property Table -->
+            <div class="glass p-6 rounded-2xl border border-white/5 overflow-x-auto">
+              <div class="flex justify-between items-center mb-4">
+                <span class="text-xs font-mono-data uppercase tracking-widest text-on-surface-variant">Active Property
+                  Investments</span>
+                <span class="text-xs text-primary font-mono-data">2 Properties</span>
+              </div>
+              <table class="w-full text-left text-sm">
+                <thead class="border-b border-white/10 text-on-surface-variant font-mono-data text-xs">
+                  <tr>
+                    <th class="pb-3">PROPERTY NAME</th>
+                    <th class="pb-3">TYPE</th>
+                    <th class="pb-3">SHARES</th>
+                    <th class="pb-3">INVESTED VALUE</th>
+                    <th class="pb-3 text-right">RENT STATUS</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-white/5">
+                  <tr>
+                    <td class="py-3.5 font-bold">Azure Heights, Mumbai</td>
+                    <td class="py-3.5 text-on-surface-variant">Residential</td>
+                    <td class="py-3.5 font-mono-data">12 Shares</td>
+                    <td class="py-3.5 font-mono-data text-primary">₹6,00,000</td>
+                    <td class="py-3.5 text-right"><span
+                        class="px-2.5 py-1 rounded bg-emerald-500/20 text-emerald-400 text-[10px] font-mono-data">RENT
+                        DEPOSITED</span></td>
+                  </tr>
+                  <tr>
+                    <td class="py-3.5 font-bold">Tech-Logistics Hub</td>
+                    <td class="py-3.5 text-on-surface-variant">Industrial</td>
+                    <td class="py-3.5 font-mono-data">25 Shares</td>
+                    <td class="py-3.5 font-mono-data text-primary">₹8,25,000</td>
+                    <td class="py-3.5 text-right"><span
+                        class="px-2.5 py-1 rounded bg-primary/20 text-primary text-[10px] font-mono-data">RENT
+                        DEPOSITED</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 7: THE ATLAS ADVANTAGE ================= -->
+  <section class="py-24 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="text-center mb-16">
+      <span class="text-xs font-mono-data text-primary uppercase tracking-widest">Why Choose Us</span>
+      <h2 class="text-3xl md:text-5xl font-extrabold mt-2">The ATLAS Advantage</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+      <div class="glass p-8 rounded-3xl flex gap-6 items-start hover:border-primary/40 transition-all">
+        <div
+          class="w-16 h-16 rounded-2xl bg-primary/10 border border-primary/30 flex items-center justify-center text-primary flex-shrink-0">
+          <span class="material-symbols-outlined text-4xl">verified_user</span>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold mb-2">Legal Ownership</h3>
+          <p class="text-on-surface-variant leading-relaxed text-sm">Every property share is backed by registered legal
+            property deeds, protecting your ownership rights.</p>
+        </div>
+      </div>
+
+      <div class="glass p-8 rounded-3xl flex gap-6 items-start hover:border-primary/40 transition-all">
+        <div
+          class="w-16 h-16 rounded-2xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 flex-shrink-0">
+          <span class="material-symbols-outlined text-4xl">visibility</span>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold mb-2">Complete Transparency</h3>
+          <p class="text-on-surface-variant leading-relaxed text-sm">View property performance, rental collection
+            reports, tenant leases, and expense breakdowns anytime.</p>
+        </div>
+      </div>
+
+      <div class="glass p-8 rounded-3xl flex gap-6 items-start hover:border-primary/40 transition-all">
+        <div
+          class="w-16 h-16 rounded-2xl bg-primary/10 border border-primary/30 flex items-center justify-center text-primary flex-shrink-0">
+          <span class="material-symbols-outlined text-4xl">water_drop</span>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold mb-2">Easy Liquidity</h3>
+          <p class="text-on-surface-variant leading-relaxed text-sm">Sell your property shares on the ATLAS secondary
+            marketplace whenever you need to withdraw cash.</p>
+        </div>
+      </div>
+
+      <div class="glass p-8 rounded-3xl flex gap-6 items-start hover:border-primary/40 transition-all">
+        <div
+          class="w-16 h-16 rounded-2xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 flex-shrink-0">
+          <span class="material-symbols-outlined text-4xl">shield</span>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold mb-2">Inflation Shield</h3>
+          <p class="text-on-surface-variant leading-relaxed text-sm">Real estate land values grow over time, protecting
+            your savings against rising inflation.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SECTION 8: ROI CALCULATOR ================= -->
+  <section id="calculator" class="py-24 bg-surface-container-high border-t border-white/5">
+    <div
+      class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto glass p-8 md:p-12 rounded-3xl border border-white/10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <div class="lg:col-span-6 space-y-8">
+          <div>
+            <span class="text-xs font-mono-data text-primary uppercase tracking-widest">Profit Estimator</span>
+            <h2 class="text-3xl md:text-5xl font-extrabold mt-2">Calculate Returns</h2>
+            <p class="text-on-surface-variant mt-2">Estimate your rental income and land value growth over time.</p>
+          </div>
+
+          <div class="space-y-6">
+            <div>
+              <div class="flex justify-between font-mono-data mb-3">
+                <span class="text-sm">Initial Property Investment</span>
+                <span id="calc-amount-display" class="text-primary font-bold text-lg">₹50,000</span>
+              </div>
+              <input id="calc-amount-slider" class="w-full" max="500000" min="10000" step="5000" type="range"
+                value="50000" />
+            </div>
+
+            <div>
+              <div class="flex justify-between font-mono-data mb-3">
+                <span class="text-sm">Investment Duration</span>
+                <span id="calc-horizon-display" class="text-primary font-bold text-lg">5 Years</span>
+              </div>
+              <input id="calc-horizon-slider" class="w-full" max="15" min="1" step="1" type="range" value="5" />
+            </div>
+          </div>
+
+          <!-- Dynamic SVG Line Chart -->
+          <div class="pt-4">
+            <span class="text-xs font-mono-data text-on-surface-variant uppercase block mb-2">Estimated Value Growth
+              Curve</span>
+            <div
+              class="w-full h-28 bg-surface-dim/80 rounded-2xl p-4 border border-white/10 flex items-center justify-center">
+              <svg class="w-full h-full" viewBox="0 0 300 100" preserveAspectRatio="none">
+                <path id="calc-chart-path" d="M 0,90 L 300,20" fill="none" stroke="#00d9ff" stroke-width="3.5"
+                  stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Calculator Result Card -->
+        <div
+          class="lg:col-span-6 glass p-8 md:p-10 rounded-3xl text-center border border-primary/30 neon-border bg-gradient-to-b from-surface-dim/80 to-surface-container-low">
+          <span class="text-xs font-mono-data text-on-surface-variant uppercase tracking-widest">Projected Total
+            Portfolio Value</span>
+          <div id="calc-total-val"
+            class="text-5xl md:text-6xl font-extrabold font-mono-data text-primary my-6 gradient-text">
+            ₹1,14,840
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 py-6 border-t border-b border-white/10 my-6 font-mono-data">
+            <div>
+              <span class="block text-xs text-on-surface-variant">LAND VALUE PROFIT</span>
+              <span id="calc-cap-gain" class="text-xl font-bold text-emerald-400">+₹64,840</span>
+            </div>
+            <div>
+              <span class="block text-xs text-on-surface-variant">EST. MONTHLY RENT</span>
+              <span id="calc-monthly-yield" class="text-xl font-bold text-primary">₹1,080</span>
+            </div>
+          </div>
+
+          <p class="text-[11px] text-on-surface-variant italic">
+            *Based on 12.4% average annualized returns from commercial & residential leases in India.
+          </p>
+
+          <a href="#investments"
+            class="block w-full mt-6 bg-primary text-on-primary-fixed py-4 rounded-xl font-bold text-base hover:shadow-[0_0_30px_rgba(0,217,255,0.5)] transition-all">
+            Explore Available Properties
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 9: EDUCATION HUB (REAL ESTATE SLANG & SIMPLE CONTEXT) ================= -->
+  <section class="py-24 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="text-center mb-16">
+      <span class="text-xs font-mono-data text-primary uppercase tracking-widest">Property Basics</span>
+      <h2 class="text-3xl md:text-5xl font-extrabold mt-2">Real Estate Guide</h2>
+      <p class="text-on-surface-variant max-w-xl mx-auto mt-2">Learn how property co-ownership builds long-term income.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="glass p-6 rounded-2xl hover:bg-white/10 transition-all cursor-pointer group">
+        <span class="material-symbols-outlined text-primary text-4xl mb-4 block">real_estate_agent</span>
+        <h4 class="font-bold text-lg mb-2 group-hover:text-primary transition-colors">Rental Yields</h4>
+        <p class="text-xs text-on-surface-variant leading-relaxed">The monthly rent collected from tenants relative to
+          property cost. Higher yield means more passive income.</p>
+      </div>
+
+      <div class="glass p-6 rounded-2xl hover:bg-white/10 transition-all cursor-pointer group">
+        <span class="material-symbols-outlined text-primary text-4xl mb-4 block">trending_up</span>
+        <h4 class="font-bold text-lg mb-2 group-hover:text-primary transition-colors">Capital Appreciation</h4>
+        <p class="text-xs text-on-surface-variant leading-relaxed">The increase in market land & building value over
+          time, boosting your overall property profit.</p>
+      </div>
+
+      <div class="glass p-6 rounded-2xl hover:bg-white/10 transition-all cursor-pointer group">
+        <span class="material-symbols-outlined text-primary text-4xl mb-4 block">group</span>
+        <h4 class="font-bold text-lg mb-2 group-hover:text-primary transition-colors">Co-Ownership</h4>
+        <p class="text-xs text-on-surface-variant leading-relaxed">Multiple investors pooling funds to buy shares in
+          high-value commercial buildings with legal deeds.</p>
+      </div>
+
+      <div class="glass p-6 rounded-2xl hover:bg-white/10 transition-all cursor-pointer group">
+        <span class="material-symbols-outlined text-primary text-4xl mb-4 block">account_balance</span>
+        <h4 class="font-bold text-lg mb-2 group-hover:text-primary transition-colors">Property Tax Savings</h4>
+        <p class="text-xs text-on-surface-variant leading-relaxed">How property ownership offers depreciation & tax
+          benefits under Indian property laws.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 10: FREQUENTLY ASKED QUESTIONS (FAQS) ================= -->
+  <section id="faq" class="py-24 bg-surface-container-low border-t border-white/5">
+    <div class="max-w-4xl mx-auto px-margin-mobile md:px-margin-desktop">
+      <div class="text-center mb-16">
+        <span class="text-xs font-mono-data text-primary uppercase tracking-widest">Clear Answers</span>
+        <h2 class="text-3xl md:text-5xl font-extrabold mt-2">Frequently Asked Questions</h2>
+        <p class="text-on-surface-variant mt-2">Everything you need to know about property co-ownership on ATLAS.</p>
+      </div>
+
+      <div class="space-y-4">
+
+        <!-- FAQ Item 1 -->
+        <div class="faq-item glass rounded-2xl border border-white/10 overflow-hidden">
+          <button
+            class="faq-btn w-full p-6 text-left flex justify-between items-center font-bold text-lg text-on-surface hover:text-primary transition-colors">
+            <span>What is real estate co-ownership?</span>
+            <span
+              class="material-symbols-outlined faq-icon text-primary transition-transform duration-300">expand_more</span>
+          </button>
+          <div
+            class="faq-content hidden px-6 pb-6 text-sm text-on-surface-variant leading-relaxed border-t border-white/5 pt-4">
+            Co-ownership allows you to buy a share of high-value commercial office towers or luxury residential flats
+            starting from just ₹10,000, instead of having to buy the entire multi-crore property alone.
+          </div>
+        </div>
+
+        <!-- FAQ Item 2 -->
+        <div class="faq-item glass rounded-2xl border border-white/10 overflow-hidden">
+          <button
+            class="faq-btn w-full p-6 text-left flex justify-between items-center font-bold text-lg text-on-surface hover:text-primary transition-colors">
+            <span>How do I earn money from my property shares?</span>
+            <span
+              class="material-symbols-outlined faq-icon text-primary transition-transform duration-300">expand_more</span>
+          </button>
+          <div
+            class="faq-content hidden px-6 pb-6 text-sm text-on-surface-variant leading-relaxed border-t border-white/5 pt-4">
+            You earn money in two ways: monthly rental income collected from corporate/residential tenants deposited
+            directly into your bank account, plus long-term profit when the property market price appreciates.
+          </div>
+        </div>
+
+        <!-- FAQ Item 3 -->
+        <div class="faq-item glass rounded-2xl border border-white/10 overflow-hidden">
+          <button
+            class="faq-btn w-full p-6 text-left flex justify-between items-center font-bold text-lg text-on-surface hover:text-primary transition-colors">
+            <span>Are my property ownership rights legally secure?</span>
+            <span
+              class="material-symbols-outlined faq-icon text-primary transition-transform duration-300">expand_more</span>
+          </button>
+          <div
+            class="faq-content hidden px-6 pb-6 text-sm text-on-surface-variant leading-relaxed border-t border-white/5 pt-4">
+            Yes. Every investment is backed by registered legal property title deeds and co-ownership documentation held
+            under an institutional trust structure for complete legal protection.
+          </div>
+        </div>
+
+        <!-- FAQ Item 4 -->
+        <div class="faq-item glass rounded-2xl border border-white/10 overflow-hidden">
+          <button
+            class="faq-btn w-full p-6 text-left flex justify-between items-center font-bold text-lg text-on-surface hover:text-primary transition-colors">
+            <span>Can I sell my property shares whenever I want?</span>
+            <span
+              class="material-symbols-outlined faq-icon text-primary transition-transform duration-300">expand_more</span>
+          </button>
+          <div
+            class="faq-content hidden px-6 pb-6 text-sm text-on-surface-variant leading-relaxed border-t border-white/5 pt-4">
+            Yes! You can list and sell your property shares anytime on the ATLAS secondary marketplace to other verified
+            buyers, or exit during scheduled property liquidation windows.
+          </div>
+        </div>
+
+        <!-- FAQ Item 5 -->
+        <div class="faq-item glass rounded-2xl border border-white/10 overflow-hidden">
+          <button
+            class="faq-btn w-full p-6 text-left flex justify-between items-center font-bold text-lg text-on-surface hover:text-primary transition-colors">
+            <span>Who manages the property maintenance and tenant leases?</span>
+            <span
+              class="material-symbols-outlined faq-icon text-primary transition-transform duration-300">expand_more</span>
+          </button>
+          <div
+            class="faq-content hidden px-6 pb-6 text-sm text-on-surface-variant leading-relaxed border-t border-white/5 pt-4">
+            Professional real estate management teams handle tenant placement, rent collection, property maintenance,
+            repairs, and legal contracts so you enjoy 100% hands-free passive income.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 11: TESTIMONIALS ================= -->
+  <section class="py-24 bg-surface-dim border-t border-white/5">
+    <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+      <div class="text-center mb-16">
+        <span class="text-xs font-mono-data text-primary uppercase tracking-widest">Community Trust</span>
+        <h2 class="text-3xl md:text-5xl font-extrabold mt-2">The Investor's Verdict</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="glass p-8 rounded-3xl border border-white/10 space-y-4">
+          <div class="flex text-amber-400 gap-1">
+            <span class="material-symbols-outlined text-sm">star</span>
+            <span class="material-symbols-outlined text-sm">star</span>
+            <span class="material-symbols-outlined text-sm">star</span>
+            <span class="material-symbols-outlined text-sm">star</span>
+            <span class="material-symbols-outlined text-sm">star</span>
+          </div>
+          <p class="text-on-surface-variant text-sm italic leading-relaxed">
+            "ATLAS has completely simplified real estate investing. I used to think I needed millions to own commercial
+            land. Now I own shares in three tech parks starting from ₹10,000."
+          </p>
+          <div class="pt-4 border-t border-white/5 flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-full bg-primary/20 border border-primary/40 flex items-center justify-center font-bold text-primary">
+              RV</div>
+            <div>
+              <p class="font-bold text-sm">Rahul Varma</p>
+              <p class="text-[10px] font-mono-data text-on-surface-variant">Tech Founder, Mumbai</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass p-8 rounded-3xl border border-white/10 space-y-4">
+          <div class="flex text-amber-400 gap-1">
+            <span class="material-symbols-outlined text-sm">star</span>
+            <span class="material-symbols-outlined text-sm">star</span>
+            <span class="material-symbols-outlined text-sm">star</span>
+            <span class="material-symbols-outlined text-sm">star</span>
+            <span class="material-symbols-outlined text-sm">star</span>
+          </div>
+          <p class="text-on-surface-variant text-sm italic leading-relaxed">
+            "The transparency is unmatched. Rental income drops directly into my bank account every month automatically.
+            Truly hands-free property returns."
+          </p>
+          <div class="pt-4 border-t border-white/5 flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-full bg-secondary/20 border border-secondary/40 flex items-center justify-center font-bold text-secondary">
+              AS</div>
+            <div>
+              <p class="font-bold text-sm">Ananya Sharma</p>
+              <p class="text-[10px] font-mono-data text-on-surface-variant">Finance Lead, New Delhi</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass p-8 rounded-3xl border border-white/10 space-y-4">
+          <div class="flex text-amber-400 gap-1">
+            <span class="material-symbols-outlined text-sm">star</span>
+            <span class="material-symbols-outlined text-sm">star</span>
+            <span class="material-symbols-outlined text-sm">star</span>
+            <span class="material-symbols-outlined text-sm">star</span>
+            <span class="material-symbols-outlined text-sm">star</span>
+          </div>
+          <p class="text-on-surface-variant text-sm italic leading-relaxed">
+            "Selling a full physical property takes months. On ATLAS, I traded a portion of my property shares in 15
+            minutes to rebalance my wealth."
+          </p>
+          <div class="pt-4 border-t border-white/5 flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-full bg-primary/20 border border-primary/40 flex items-center justify-center font-bold text-primary">
+              VM</div>
+            <div>
+              <p class="font-bold text-sm">Vikram Mehta</p>
+              <p class="text-[10px] font-mono-data text-on-surface-variant">NRI Investor, Dubai</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 12: PARTNERS MARQUEE ================= -->
+  <section class="py-12 bg-surface-dim border-t border-white/5 overflow-hidden opacity-60">
+    <div class="flex whitespace-nowrap animate-marquee">
+      <div
+        class="flex items-center gap-20 mx-10 text-xl font-bold font-mono-data text-on-surface-variant tracking-wider">
+        <span>PRIME ESTATE</span>
+        <span>GLOBAL REALTORS</span>
+        <span>INDUS VENTURES</span>
+        <span>SKYLINE CAP</span>
+        <span>METRO REALTY</span>
+      </div>
+      <div
+        class="flex items-center gap-20 mx-10 text-xl font-bold font-mono-data text-on-surface-variant tracking-wider">
+        <span>PRIME ESTATE</span>
+        <span>GLOBAL REALTORS</span>
+        <span>INDUS VENTURES</span>
+        <span>SKYLINE CAP</span>
+        <span>METRO REALTY</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 13: FINAL CTA ================= -->
+  <section
+    class="relative py-28 px-margin-mobile md:px-margin-desktop overflow-hidden text-center border-t border-white/5">
+    <div class="absolute inset-0 bg-surface-container-lowest">
+      <div
+        class="absolute inset-0 opacity-20 bg-[radial-gradient(#00d9ff_1px,transparent_1px)] [background-size:32px_32px]">
+      </div>
+    </div>
+
+    <div class="relative z-10 max-w-3xl mx-auto space-y-6">
+      <h2 class="text-4xl md:text-6xl font-extrabold tracking-tight">
+        Start Building Your Real Estate Portfolio Today.
+      </h2>
+      <p class="text-lg text-on-surface-variant">
+        Join 50,000+ investors securing financial growth through institutional-grade property assets.
+      </p>
+      <div class="pt-6 flex justify-center gap-4">
+        <a href="#investments"
+          class="bg-primary text-on-primary-fixed px-10 py-4 rounded-xl font-bold text-lg shadow-[0_0_40px_rgba(0,217,255,0.5)] hover:scale-105 transition-all">
+          Explore Available Properties
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER WITH FOUNDER TILE ================= -->
+  <footer class="py-16 bg-surface-dim border-t border-white/10">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+
+      <!-- DEDICATED FOUNDER TILE -->
+      <div
+        class="glass-gold p-6 md:p-8 rounded-3xl border border-amber-500/40 flex flex-col md:flex-row items-center gap-6 shadow-[0_0_35px_rgba(251,191,36,0.18)] max-w-3xl mx-auto mb-16 text-left">
+        <img alt="Ankur Chaturvedi - Founder"
+          class="w-28 h-28 md:w-32 md:h-32 rounded-2xl object-cover border-2 border-amber-400/60 shadow-xl flex-shrink-0"
+          src="ankur_chaturvedi.jpg" />
+        <div class="space-y-2">
+          <div class="flex items-center gap-2">
+            <span
+              class="text-xs font-mono-data text-amber-400 font-bold uppercase tracking-widest bg-amber-500/20 px-3 py-1 rounded-full border border-amber-500/40">Founder
+              & Leadership</span>
+          </div>
+          <h3 class="text-2xl font-bold text-on-surface">Ankur Chaturvedi</h3>
+          <p class="text-base font-semibold text-amber-300 italic">"Small investments. Better liquidity. Real estate for
+            everyone."</p>
+          <p class="text-xs text-on-surface-variant leading-relaxed">
+            Pioneering accessible, transparent, and liquid fractional property ownership for all Indian investors.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pt-6 border-t border-white/5">
+        <div class="space-y-4">
+          <div class="font-bold text-2xl text-primary neon-glow">ATLAS</div>
+          <p class="text-xs text-on-surface-variant leading-relaxed">Pioneering fractional real estate ownership through
+            digital transparency and institutional governance.</p>
+        </div>
+
+        <div>
+          <h5 class="font-bold text-sm mb-4">Properties</h5>
+          <ul class="space-y-2 text-xs text-on-surface-variant">
+            <li><a class="hover:text-primary transition-colors" href="#investments">Residential Apartments</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#investments">Commercial Office Towers</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#investments">Industrial Logistics Warehouses</a>
+            </li>
+            <li><a class="hover:text-primary transition-colors" href="#investments">Land Plots</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="font-bold text-sm mb-4">Resources</h5>
+          <ul class="space-y-2 text-xs text-on-surface-variant">
+            <li><a class="hover:text-primary transition-colors" href="#faq">Legal Property Deeds FAQ</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#faq">Investor Guidelines</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#calculator">Rental Yield Calculator</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#faq">Support Center</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="font-bold text-sm mb-4">Locations</h5>
+          <p class="text-xs text-on-surface-variant mb-4">Mumbai • New Delhi • Bangalore • Hyderabad</p>
+          <div class="flex gap-4 text-on-surface-variant">
+            <span class="material-symbols-outlined hover:text-primary cursor-pointer">public</span>
+            <span class="material-symbols-outlined hover:text-primary cursor-pointer">chat</span>
+            <span class="material-symbols-outlined hover:text-primary cursor-pointer">mail</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-8 border-t border-white/5 text-center text-xs text-on-surface-variant font-mono-data">
+        © 2026 ATLAS Fractional Real Estate Platform. All rights reserved. Registered Co-Ownership.
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ================= MODALS ================= -->
+
+  <!-- Modal 1: Asset Details Inspection Modal -->
+  <div id="asset-detail-modal"
+    class="modal-overlay hidden fixed inset-0 z-[200] bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
+    <div
+      class="modal-content glass p-6 md:p-8 rounded-3xl max-w-2xl w-full border border-white/20 relative max-h-[90vh] overflow-y-auto">
+      <button
+        class="close-modal-btn absolute top-6 right-6 z-10 p-2 rounded-full bg-black/50 text-on-surface hover:text-primary transition-colors">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+
+      <div class="space-y-6">
+        <div class="h-64 rounded-2xl bg-cover bg-center relative overflow-hidden" id="modal-asset-img-container">
+          <img id="modal-asset-img" class="w-full h-full object-cover" src="" alt="Property Image" />
+          <div class="absolute top-4 left-4">
+            <span id="modal-asset-type"
+              class="bg-primary/20 text-primary text-xs font-mono-data px-3 py-1 rounded-full backdrop-blur-md border border-primary/30"></span>
+          </div>
+        </div>
+
+        <div>
+          <h3 id="modal-asset-title" class="text-2xl md:text-3xl font-extrabold"></h3>
+          <p id="modal-asset-location" class="text-xs font-mono-data text-primary mt-1"></p>
+          <p id="modal-asset-desc" class="text-sm text-on-surface-variant mt-4 leading-relaxed"></p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4 p-4 bg-white/5 rounded-2xl border border-white/5">
+          <div>
+            <span class="text-xs text-on-surface-variant uppercase font-mono-data">Min Investment</span>
+            <div id="modal-asset-min" class="text-xl font-bold text-on-surface mt-0.5 font-mono-data"></div>
+          </div>
+          <div>
+            <span class="text-xs text-on-surface-variant uppercase font-mono-data">Projected Rental ROI</span>
+            <div id="modal-asset-roi" class="text-xl font-bold text-amber-400 mt-0.5 font-mono-data"></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs font-mono-data mb-2">
+            <span id="modal-asset-funded-text" class="text-on-surface-variant"></span>
+            <span class="text-primary">Verified Property Deed Allocation</span>
+          </div>
+          <div class="w-full bg-white/10 h-2 rounded-full overflow-hidden">
+            <div id="modal-asset-progress" class="bg-primary h-full rounded-full shadow-[0_0_10px_#00d9ff]"></div>
+          </div>
+        </div>
+
+        <a href="#calculator"
+          class="close-modal-btn block text-center w-full bg-primary text-on-primary-fixed py-4 rounded-xl font-bold text-base hover:shadow-[0_0_30px_rgba(0,217,255,0.5)] transition-all">
+          Calculate Property Returns
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Watch Demo Video Modal -->
+  <div id="demo-video-modal"
+    class="modal-overlay hidden fixed inset-0 z-[200] bg-black/90 backdrop-blur-lg flex items-center justify-center p-4">
+    <div class="modal-content glass p-6 rounded-3xl max-w-3xl w-full border border-white/20 relative">
+      <button
+        class="close-modal-btn absolute top-4 right-4 z-10 text-on-surface-variant hover:text-primary transition-colors">
+        <span class="material-symbols-outlined text-3xl">close</span>
+      </button>
+      <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+        <span class="material-symbols-outlined text-primary">play_circle</span> ATLAS Platform Walkthrough
+      </h3>
+      <div
+        class="aspect-video w-full bg-surface-dim rounded-2xl border border-white/10 flex items-center justify-center relative overflow-hidden">
+        <div class="text-center p-8 space-y-4">
+          <span class="material-symbols-outlined text-primary text-7xl animate-pulse">domain</span>
+          <p class="text-lg font-bold text-on-surface">ATLAS Property Demo Video</p>
+          <p class="text-xs text-on-surface-variant max-w-md mx-auto">Experience seamless fractional property
+            co-ownership across Indian growth corridors, monthly rent payouts, and secondary market trading.</p>
+          <button
+            class="close-modal-btn bg-primary/20 text-primary border border-primary/40 px-6 py-2 rounded-full text-xs font-mono-data uppercase hover:bg-primary hover:text-on-primary-fixed transition-all">Close
+            Preview</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="hero-animation.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
